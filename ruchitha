@@ -1,0 +1,3 @@
+#include<stdio.h>
+#include<coino.h>
+define 3.14
